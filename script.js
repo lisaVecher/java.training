@@ -111,3 +111,101 @@ const str = "Hello world";
 const hello = str.slice(0, 5);
 
 console.log(hello);
+
+function checkForName(fullName, firstName) {
+  return fullName.toLowerCase().includes(firstName.toLowerCase());
+}
+
+console.log(checkForName("Jason Neis", "jAsOn"));
+
+// Виклик функції checkForName("Jason Neis", "Jason") повертає true
+// Виклик функції checkForName("Jason Neis", "jAsOn") повертає true
+// Виклик функції checkForName("Jason Neis", "Jacob") повертає false
+// Виклик функції checkForName("Caty Stars", "Caty") повертає true
+// Виклик функції checkForName("Caty Stars", "cAtY") повертає true
+// Виклик функції checkForName("Caty Stars", "Andromeda") повертає false
+
+function checkFileExtension(fileName, ext) {
+  if (fileName.endsWith(ext)) {
+    return "File extension matches";
+  } else {
+    return "File extension does not match";
+  }
+}
+
+console.log(checkFileExtension("app.js", ".html"));
+
+// Виклик функції checkFileExtension("styles.css", ".css") повертає "File extension matches"
+// Виклик функції checkFileExtension("styles.css", ".js") повертає "File extension does not match"
+// Виклик функції checkFileExtension("app.js", ".js") повертає "File extension matches"
+// Виклик функції checkFileExtension("app.js", ".html") повертає "File extension does not match"
+// Виклик функції checkFileExtension("index.html", ".html") повертає "File extension matches"
+// Виклик функції checkFileExtension("index.html", ".css") повертає "File extension does not match"
+// Виклик функції checkFileExtension("index.html", ".js") повертає "File extension does not match"
+
+function getFileName(file) {
+  const dotIndex = file.indexOf(".");
+  if (dotIndex === -1) {
+    return file;
+  } else return file.slice(0, dotIndex);
+}
+
+console.log(getFileName("app"));
+
+// Виклик функції getFileName("styles.css") повертає "styles"
+// Виклик функції getFileName("app.js") повертає "app"
+// Виклик функції getFileName("app") повертає "app"
+// Виклик функції getFileName("index.js") повертає "index"
+// Виклик функції getFileName("index.html") повертає "index"
+// Виклик функції getFileName("index.css") повертає "index"
+// Виклик функції getFileName("index") повертає "index"
+
+function createFileName(name, ext) {
+  return `${name.trim()}.${ext}`;
+}
+
+console.log(createFileName(" order ", "txt"));
+
+// Виклик функції createFileName(" order ", "txt") повертає "order.txt"
+// Виклик функції createFileName("report ", "csv") повертає "report.csv"
+// Виклик функції createFileName(" presentation", "xml") повертає "presentation.xml"
+
+// function calculateTotal(number) {
+//   let total = 0;
+//   let i = 1;
+
+//   while (i <= number) {
+//     total += i; // те ж саме, що total = total + i
+//     i += 1; // i = i + 1
+//   }
+
+//   return total;
+// }
+
+// console.log(calculateTotal(24));
+
+// Виклик функції calculateTotal(1) повертає 1
+// Виклик функції calculateTotal(3) повертає 6
+// Виклик функції calculateTotal(0) повертає 0
+// Виклик функції calculateTotal(18) повертає 171
+// Виклик функції calculateTotal(24) повертає 300
+// Виклик функції calculateTotal() з випадковим числом повертає правильне значення
+
+function calculateTotal(number) {
+  let sum = 0;
+
+  for (let b = 0; b <= number; b += 1) {
+    sum += b;
+  }
+
+  return sum;
+}
+
+console.log(calculateTotal());
+
+// Виклик функції calculateTotal(1) повертає 1
+// Виклик функції calculateTotal(0) повертає 0
+// Виклик функції calculateTotal(7) повертає 28
+// Виклик функції calculateTotal(18) повертає 171
+// Виклик функції calculateTotal(24) повертає 300
+// Виклик функції calculateTotal() з випадковим числом повертає правильне значення
