@@ -209,3 +209,83 @@ console.log(calculateTotal());
 // Виклик функції calculateTotal(18) повертає 171
 // Виклик функції calculateTotal(24) повертає 300
 // Виклик функції calculateTotal() з випадковим числом повертає правильне значення
+
+function calculateEvenTotal(number) {
+  let sum = 0;
+
+  for (let a = 1; a <= number; a++) {
+    if (a % 2 === 0) {
+      sum += a;
+    }
+  }
+
+  return sum;
+}
+
+console.log(calculateEvenTotal(18));
+
+// Виклик функції calculateEvenTotal(1) повертає 0
+// Виклик функції calculateEvenTotal(3) повертає 2
+// Виклик функції calculateEvenTotal(7) повертає 12
+// Виклик функції calculateEvenTotal(18) повертає 90
+// Виклик функції calculateEvenTotal(27) повертає 182
+// Виклик функції calculateEvenTotal() з випадковим числом повертає правильне значення
+
+function sumEvenNumbers(limit, divisor) {
+  let count = 0;
+
+  for (let i = 1; i <= limit; i++) {
+    if (i % divisor === 0) {
+      count += 1;
+    }
+  }
+  return count;
+}
+
+console.log(sumEvenNumbers(20, 5));
+
+function findNumber(start, end, divisor) {
+  for (let i = start; i <= end; i++) {
+    if (i % divisor === 0) {
+      return i;
+    }
+  }
+}
+
+console.log(findNumber(6, 9, 4));
+
+// Виклик findNumber(2, 6, 5) повертає 5
+// Виклик findNumber(8, 17, 3) повертає 9
+// Виклик findNumber(6, 9, 4) повертає 8
+// Виклик findNumber(16, 35, 7) повертає 21
+
+// function getExtremeElements(array) {
+//   const firstElIndex = array[0];
+//   const lastElIndex = array[array.length - 1];
+
+//   return [firstElIndex, lastElIndex];
+// }
+
+// console.log(getExtremeElements(["Earth", "Mars", "Venus"]));
+
+// Виклик getExtremeElements([1, 2, 3, 4, 5]) повертає [1, 5]
+// Виклик getExtremeElements(["Earth", "Mars", "Venus"]) повертає ["Earth", "Venus"]
+// Виклик getExtremeElements(["apple", "peach", "pear", "banana"]) повертає ["apple", "banana"]
+
+// function getEdges(array) {
+//   const first = array[0];
+//   const last = array[array.length - 1];
+
+//   return [first, last];
+// }
+
+// console.log(getEdges([1, 2, 3, 4, 5, 6]));
+
+// function getMiddleThree(array) {
+//   return array.slice(2, 5);
+// }
+
+// console.log(getMiddleThree([5, 10, 15, 20, 25, 30, 35]));
+
+// let value;
+// console.log(typeof value);
